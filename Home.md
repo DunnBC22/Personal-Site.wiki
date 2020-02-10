@@ -1,6 +1,6 @@
 Welcome to the first-react-app wiki!
 
-I intend to add a few features and updates in future versions. Of the updates I have in mind are (in no particular order): 
+I intend to add a few features and updates in future versions. The one update that I have in mind as of right now is: 
 
 1. Using the Material UI to clean up the aesthetics of the Contact Me Form.
 
