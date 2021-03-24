@@ -1,4 +1,4 @@
-Welcome to the first-react-app wiki!
+Welcome to the wiki for my Personal Site!
 
 I intend to add a few features and updates in future versions. The one update that I have in mind as of right now is: 
 
